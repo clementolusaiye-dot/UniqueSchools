@@ -1,0 +1,6 @@
+{
+  "name": "Nigerian School Management System",
+  "description": "A comprehensive primary and secondary school management platform for academics, custom grading systems, CA structures, student and teacher profiles, finance, and library tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
